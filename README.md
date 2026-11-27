@@ -4,9 +4,11 @@
 Mempermudah pengguna melihat jadwal pertandingan Premier League musim 2026/27 per ronde dan per klub melalui tampilan kartu dua kolom berlogo klub, serta menjawab pertanyaan jadwal dan aturan dasar laga secara cepat berbasis data jadwal dan FAQ melalui antarmuka Streamlit dan Groq API.
 
 ## Dataset
-Sumber: [Isi sumber dataset terbuka jadwal Premier League 2026/27]
-Lisensi: [Isi lisensi dataset, mis. Open Data / CC BY 4.0 / Sesuai sumber]
-Jumlah data: [Isi jumlah baris/pertandingan di file jadwal, mis. 380 pertandingan]
+## Dataset
+Sumber: openfootball/football.json (musim 2026-27, Premier League)
+link : https://github.com/openfootball/football.json
+Lisensi: CC0-1.0 (Public Domain)
+Jumlah data: en.1.json dengan 1942 lines kemudian di ubah menjadi CSV menjadi 381
 
 ## Metode
 Retrieval-Augmented Generation (RAG) berbasis pencocokan kata kunci/ronde/klub atas data jadwal dan 9 topik FAQ acuan, dipadukan dengan deteksi model aktif otomatis via endpoint `/openai/v1/models` Groq API (dengan fallback konteks lokal jika API tidak tersedia) dan antarmuka web Streamlit.
