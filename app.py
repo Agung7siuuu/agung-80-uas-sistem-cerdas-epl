@@ -697,7 +697,6 @@ with st.sidebar:
         type="password",
         placeholder="gsk_...",
     )
-    st.caption("Kosongkan GROQ_API_KEY_DEFAULT & kolom input sebelum upload ke LMS.")
 
 df_jadwal, sumber_csv = load_schedule_csv()
 if df_jadwal.empty:
